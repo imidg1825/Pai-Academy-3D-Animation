@@ -6,8 +6,8 @@
 
 [![Пай в Академии — кадр из мультфильма](media/cover.jpg)](https://imidg1825.github.io/python-interview-academy-demo/academy-demo-40s.mp4)
 
-[![Смотреть мультфильм](https://img.shields.io/badge/Смотреть_мультфильм-70_секунд-e8ab42?style=for-the-badge)](https://imidg1825.github.io/python-interview-academy-demo/academy-demo-40s.mp4)
-[![Демо Академии](https://img.shields.io/badge/Попробовать_Академию-Python-3572A5?style=for-the-badge)](https://imidg1825.github.io/python-interview-academy-demo/)
+[![Смотреть мультфильм — 70 секунд](https://img.shields.io/badge/%D0%A1%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%20%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%C2%B7%2070%20%D1%81%D0%B5%D0%BA%D1%83%D0%BD%D0%B4-e8ab42?style=for-the-badge)](https://imidg1825.github.io/python-interview-academy-demo/academy-demo-40s.mp4)
+[![Попробовать Академию](https://img.shields.io/badge/%D0%9F%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%90%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D0%B8%D1%8E-3572A5?style=for-the-badge)](https://imidg1825.github.io/python-interview-academy-demo/)
 
 `Blender` · `Codex / GPT-6.3 Astra` · `Sound` · `Python` · `FFmpeg`
 
